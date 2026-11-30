@@ -20,5 +20,6 @@ YouTube description.
 - [Gotland, Episode 1: Ships of Stone](gotland-01-ships-of-stone/)
 - [Gotland, Episode 2: The Gutasaga](gotland-02-gutasaga/)
 - [Gotland, Episode 3: Silver Island](gotland-03-silver-island/)
+- [Gotland, Episode 4: A Church for Every Parish](gotland-04-churches/)
 
 Found an error? Comment on the video with a source and we'll review it.
