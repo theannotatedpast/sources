@@ -18,11 +18,9 @@ YouTube description.
 - [Visby: The Rise and Fall of a Medieval Baltic Trading Town](visby-rise-and-fall/)
 - [How Swedish-Speaking Åland Ended Up in Finland](aland-swedish-speaking/)
 - [Gotland, Episode 1: Ships of Stone](gotland-01-ships-of-stone/)
-- [Gotland, Episode 5: Pirates and the Teutonic Order](gotland-05-pirates-teutonic-order/)
 - [Gotland, Episode 2: The Gutasaga](gotland-02-gutasaga/)
-- [Gotland, Episode 4: A Church for Every Parish](gotland-04-churches/)
 - [Gotland, Episode 3: Silver Island](gotland-03-silver-island/)
-- [Gotland, Episode 6: Swedish Again?](gotland-06-swedish-again/)
-- [Why Sweden's Witch Panic Really Stopped in 1676](swedish-witch-panic/)
+- [Gotland, Episode 4: A Church for Every Parish](gotland-04-churches/)
+- [Gotland, Episode 5: Pirates and the Teutonic Order](gotland-05-pirates-teutonic-order/)
 
 Found an error? Comment on the video with a source and we'll review it.
