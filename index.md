@@ -22,5 +22,6 @@ YouTube description.
 - [Gotland, Episode 3: Silver Island](gotland-03-silver-island/)
 - [Gotland, Episode 4: A Church for Every Parish](gotland-04-churches/)
 - [Gotland, Episode 5: Pirates and the Teutonic Order](gotland-05-pirates-teutonic-order/)
+- [Gotland, Episode 6: Swedish Again?](gotland-06-swedish-again/)
 
 Found an error? Comment on the video with a source and we'll review it.
