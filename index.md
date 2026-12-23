@@ -25,5 +25,6 @@ YouTube description.
 - [Gotland, Episode 5: Pirates and the Teutonic Order](gotland-05-pirates-teutonic-order/)
 - [Gotland, Episode 6: Swedish Again?](gotland-06-swedish-again/)
 - [Gotland, Episode 7: The Fortress Island](gotland-07-fortress-island/)
+- [The Camera Found in the Arctic After 33 Years](andree-expedition/)
 
 Found an error? Comment on the video with a source and we'll review it.
