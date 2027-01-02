@@ -27,5 +27,6 @@ YouTube description.
 - [Gotland, Episode 7: The Fortress Island](gotland-07-fortress-island/)
 - [The Camera Found in the Arctic After 33 Years](andree-expedition/)
 - [Who Shot Charles XII of Sweden? What the Evidence Shows](charles-xii-death/)
+- [The Doctor Who Ruled Denmark: Why Was He Condemned in 1772?](struensee/)
 
 Found an error? Comment on the video with a source and we'll review it.
